@@ -12,9 +12,9 @@
 
 ## [v2.11.0](https://github.com/jaywcjlove/key-clicker/releases/tag/v2.11.0)
 
-1. feat：新增设置选项，支持在按键按下音效后播放按键抬起音效。
-2. fix：修复快速连续输入时，部分按键音效无法播放的问题，确保每次按键都有对应音效。
-3. fix：修复应用自动停止运行并被强制退出的问题。
+1. feat：新增设置，可在指定应用处于前台时静音按键音效。
+2. fix：在排除应用菜单中显示应用图标。
+3. fix：暂停后立即播放第一个按键音效。
 
 ## [v2.10.0](https://github.com/jaywcjlove/key-clicker/releases/tag/v2.10.0)
 

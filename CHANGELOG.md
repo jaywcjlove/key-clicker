@@ -7,9 +7,9 @@ Changelog
 
 ## [v2.11.0](https://github.com/jaywcjlove/key-clicker/releases/tag/v2.11.0)
 
-1. feat: add a setting to play the key up sound after the key down sound.
-2. fix: play a sound for each keystroke when typing quickly.
-3. fix: prevent the app from automatically stopping and force quitting.
+1. feat: add a setting to mute key sounds while chosen apps are in front. 
+2. fix: show app icons in the excluded apps menu. 
+3. fix: start the first key sound immediately after a pause. 
 
 ## [v2.10.0](https://github.com/jaywcjlove/key-clicker/releases/tag/v2.10.0)
 
